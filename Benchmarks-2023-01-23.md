@@ -14,6 +14,15 @@
 
 - [MLPerfTiny](https://github.com/mlcommons/tiny) Benchmark
 
+### Package Versions
+
+- MLonMCU : 2ab749d3747c04f3b01973ef955bda5be0964f0f
+- TFLM :  f050eec7e32a0895f7658db21a4bdbd0975087a5
+- TVM :  Nightly Pre-Build 
+- Spike : 0bc176b3fca43560b9e8586cdbc41cfde073e17a
+- Spike PK : 7e9b671c0415dfd7b562ac934feb9380075d4aa2
+
+
 ### Miscellaneous
 
 - Used `-Os` flag for compilation.
@@ -108,10 +117,10 @@ Used data/kernel layouts:
 | 86102169 | 530776 | 180968 | 462932 | 67828 | 0 | NHWC | Default |
 | 46356353 | 531550 | 180968 | 462932 | 68602 | 0 | NCHW | Autotuned |
 | 86102172 | 530780 | 180968 | 462932 | 67832 | 0 | NHWC | Autotuned |
-| 48514662 | 332810 | 85588 | 266324 | 66470 | 0 |  | muRISCV-NN |
-| 26022393 | 333574 | 85588 | 266324 | 67234 | 64 |  | muRISCV-NN |
-| 7585344 | 333594 | 85588 | 266324 | 67254 | 1024 |  | muRISCV-NN |
-| 40307469 | 334698 | 85588 | 266080 | 68542 | 0 |  | muRISCV-NN |
+| 48514662 | 332808 | 85588 | 266324 | 66468 | 0 |  | muRISCV-NN |
+| 26022393 | 333578 | 85588 | 266324 | 67238 | 64 |  | muRISCV-NN |
+| 7585344 | 333570 | 85588 | 266324 | 67230 | 1024 |  | muRISCV-NN |
+| 40307469 | 334700 | 85588 | 266080 | 68544 | 0 |  | muRISCV-NN |
  
 
 ### Image Classification (`resnet`)
@@ -125,7 +134,7 @@ Used data/kernel layouts:
 | 62228697 | 147004 | 55444 | 87332 | 59656 | 0 |  | muRISCV-NN |
 | 37562261 | 147708 | 55444 | 87332 | 60360 | 64 |  | muRISCV-NN |
 | 5764863 | 147708 | 55444 | 87332 | 60360 | 1024 |  | muRISCV-NN |
-| 64455063 | 150898 | 55444 | 87088 | 63734 | 0 |  | muRISCV-NN |
+| 64455063 | 150900 | 55444 | 87088 | 63736 | 0 |  | muRISCV-NN |
 
 
 ### Anomaly Detection (`toycar`)
@@ -137,8 +146,8 @@ Used data/kernel layouts:
 | 2041108 | 617982 | 6804 | 537988 | 79978 | 0 | NCHW | Autotuned |
 | 2041108 | 617982 | 6804 | 537988 | 79978 | 0 | NHWC | Autotuned |
 | 1822351 | 324984 | 4692 | 273924 | 51044 | 0 |  | muRISCV-NN |
-| 626124 | 325026 | 4692 | 273924 | 51086 | 64 |  | muRISCV-NN |
-| 435700 | 325030 | 4692 | 273924 | 51090 | 1024 |  | muRISCV-NN |
+| 626124 | 325030 | 4692 | 273924 | 51090 | 64 |  | muRISCV-NN |
+| 435700 | 325028 | 4692 | 273924 | 51088 | 1024 |  | muRISCV-NN |
 | 1066416 | 327302 | 4692 | 273680 | 53546 | 0 |  | muRISCV-NN |
 
 
