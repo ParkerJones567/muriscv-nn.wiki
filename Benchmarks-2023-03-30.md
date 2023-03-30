@@ -46,7 +46,7 @@ Comparing reference kernel implementations (`Default`) with `cmsis-nn` optimized
 | 15509829 | 158148 | 36200 | 63656 | 93284 | 0 | muRISCV-NN |  |
 | 9026170 | 157944 | 36208 | 63652 | 93088 | 64 | muRISCV-NN | VEXT |
 | 2135130 | 157944 | 36208 | 63652 | 93088 | 1024 | muRISCV-NN | VEXT |
-| 8764754 | 199508 | 36344 | 70740 | 123772 | 0 | muRISCV-NN | PEXT |
+| 7187707 | 201534 | 36344 | 70740 | 125798 | 0 | muRISCV-NN | PEXT |
  
 
 ### Visual Wake Words (`vww`)
@@ -57,7 +57,7 @@ Comparing reference kernel implementations (`Default`) with `cmsis-nn` optimized
 | 46510032 | 431872 | 134516 | 337296 | 93368 | 0 | muRISCV-NN |  |
 | 27212603 | 431668 | 134524 | 337292 | 93172 | 64 | muRISCV-NN | VEXT |
 | 8775554 | 431668 | 134524 | 337292 | 93172 | 1024 | muRISCV-NN | VEXT |
-| 28118459 | 473224 | 134660 | 344380 | 123848 | 0 | muRISCV-NN | PEXT |
+| 23266877 | 475250 | 134660 | 344380 | 125874 | 0 | muRISCV-NN | PEXT |
  
 
 
@@ -69,7 +69,7 @@ Comparing reference kernel implementations (`Default`) with `cmsis-nn` optimized
 | 62519499 | 192280 | 68948 | 102488 | 88584 | 0 | muRISCV-NN |  |
 | 37856218 | 192866 | 68956 | 102500 | 89162 | 64 | muRISCV-NN | VEXT |
 | 6058820 | 192866 | 68956 | 102500 | 89162 | 1024 | muRISCV-NN | VEXT |
-| 28135050 | 236604 | 69092 | 109572 | 122036 | 0 | muRISCV-NN | PEXT |
+| 28124775 | 238630 | 69092 | 109572 | 124062 | 0 | muRISCV-NN | PEXT |
  
 
 ### Anomaly Detection (`toycar`)
@@ -80,7 +80,7 @@ Comparing reference kernel implementations (`Default`) with `cmsis-nn` optimized
 | 1920500 | 349928 | 19392 | 280872 | 67848 | 0 | muRISCV-NN |  |
 | 729214 | 349838 | 19396 | 280868 | 67766 | 64 | muRISCV-NN | VEXT |
 | 538790 | 349838 | 19396 | 280868 | 67766 | 1024 | muRISCV-NN | VEXT |
-| 1179820 | 391828 | 19536 | 287956 | 98876 | 0 | muRISCV-NN | PEXT |
+| 1174701 | 393854 | 19536 | 287956 | 100902 | 0 | muRISCV-NN | PEXT |
  
 
 ## TVM
@@ -106,7 +106,7 @@ Used data/kernel layouts:
 | 15355980 | 99626 | 19140 | 36644 | 62966 | 0 |  | muRISCV-NN |  |
 | 10091110 | 99576 | 23604 | 36644 | 62916 | 64 |  | muRISCV-NN | VEXT |
 | 3987654 | 99576 | 23604 | 36644 | 62916 | 1024 |  | muRISCV-NN | VEXT |
-| 9421423 | 104220 | 20292 | 36400 | 67744 | 0 |  | muRISCV-NN | PEXT |
+| 7839243 | 106246 | 20292 | 36400 | 69770 | 0 |  | muRISCV-NN | PEXT |
  
 
 ### Visual Wake Words (`vww`)
@@ -117,10 +117,10 @@ Used data/kernel layouts:
 | 86102169 | 530776 | 180968 | 462932 | 67828 | 0 | NHWC | Default |  |
 | 46356353 | 531550 | 180968 | 462932 | 68602 | 0 | NCHW | Autotuned |  |
 | 86102172 | 530780 | 180968 | 462932 | 67832 | 0 | NHWC | Autotuned |  |
-| 45331325 | 333204 | 85588 | 266324 | 66864 | 0 |  | muRISCV-NN |  |
-| 26022364 | 333466 | 85588 | 266324 | 67126 | 64 |  | muRISCV-NN | VEXT |
-| 7585315 | 333408 | 85588 | 266324 | 67068 | 1024 |  | muRISCV-NN | VEXT |
-| 26909538 | 338074 | 85588 | 266080 | 71918 | 0 |  | muRISCV-NN | PEXT |
+| 45331325 | 333208 | 85588 | 266324 | 66868 | 0 |  | muRISCV-NN |  |
+| 26022364 | 333422 | 85588 | 266324 | 67082 | 64 |  | muRISCV-NN | VEXT |
+| 7585315 | 333432 | 85588 | 266324 | 67092 | 1024 |  | muRISCV-NN | VEXT |
+| 22047693 | 340084 | 85588 | 266080 | 73928 | 0 |  | muRISCV-NN | PEXT |
  
 
 ### Image Classification (`resnet`)
@@ -131,10 +131,10 @@ Used data/kernel layouts:
 | 115540068 | 217372 | 108360 | 163156 | 54200 | 0 | NHWC | Default |  |
 | 56900335 | 220452 | 92176 | 163156 | 57280 | 0 | NCHW | Autotuned |  |
 | 115536141 | 217470 | 108360 | 163156 | 54298 | 0 | NHWC | Autotuned |  |
-| 62228686 | 146938 | 55444 | 87332 | 59590 | 0 |  | muRISCV-NN |  |
+| 62228686 | 146940 | 55444 | 87332 | 59592 | 0 |  | muRISCV-NN |  |
 | 37562250 | 147640 | 55444 | 87332 | 60292 | 64 |  | muRISCV-NN | VEXT |
 | 5764852 | 147640 | 55444 | 87332 | 60292 | 1024 |  | muRISCV-NN | VEXT |
-| 27822203 | 154564 | 55444 | 87088 | 67400 | 0 |  | muRISCV-NN | PEXT |
+| 27822203 | 156590 | 55444 | 87088 | 69426 | 0 |  | muRISCV-NN | PEXT |
 
 
 ### Anomaly Detection (`toycar`)
@@ -146,8 +146,8 @@ Used data/kernel layouts:
 | 2041108 | 617982 | 6804 | 537988 | 79978 | 0 | NCHW | Autotuned |  |
 | 2041108 | 617982 | 6804 | 537988 | 79978 | 0 | NHWC | Autotuned |  |
 | 1822341 | 324918 | 4692 | 273924 | 50978 | 0 |  | muRISCV-NN |  |
-| 626112 | 324962 | 4692 | 273924 | 51022 | 64 |  | muRISCV-NN | VEXT |
-| 435690 | 324966 | 4692 | 273924 | 51026 | 1024 |  | muRISCV-NN | VEXT |
+| 626114 | 324966 | 4692 | 273924 | 51026 | 64 |  | muRISCV-NN | VEXT |
+| 435690 | 324964 | 4692 | 273924 | 51024 | 1024 |  | muRISCV-NN | VEXT |
 | 1066406 | 327242 | 4692 | 273680 | 53486 | 0 |  | muRISCV-NN | PEXT |
 
 
